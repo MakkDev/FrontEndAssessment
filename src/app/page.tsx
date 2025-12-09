@@ -1,4 +1,5 @@
-import { Stack, Typography } from "@mui/material";
+import { Stack } from "@mui/material";
+import OperationList from "./components/OperationList";
 
 export default function Home() {
   return (
@@ -10,7 +11,7 @@ export default function Home() {
         alignItems: "center",
       }}
     >
-      <Typography variant="h1">Hello World</Typography>
+      <OperationList />
     </Stack>
   );
 }
