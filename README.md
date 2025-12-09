@@ -1,12 +1,3 @@
 ## Veryable Frontend Challenge
 
-### **Goal**
-
-This challenge assesses your proficiency in **React** and **Next.js**, including concepts like **API calls** and handling **loading** and **error states**.
-
----
-
-### **Problem Statement**
-
-1.  **Clone the starter repository** using the provided link: [Github Repo](https://github.com/Veryable/Frontend-Assessment).
-2.  Make a `GET` API call to the endpoint: `https://frontend-challenge.veryableops.com/`. This endpoint provides the data for rendering.
+The instructions didn’t specify a limit on check-ins, so I designed it to support multiple check-in/check-out cycles. That’s why I implemented a sessions array instead of a single check-in/check-out pair.
